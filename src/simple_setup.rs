@@ -12,14 +12,14 @@ fn setup(mut cmd: Commands) {
         DirectionalLight::default(),
         Transform::from_rotation(Quat::from_euler(
             EulerRot::XYZ,
-            PI * 2f32 / 3f32,
-            PI / 8f32,
-            0f32,
+            PI * 2.0 / 3.0,
+            PI / 8.0,
+            0.0,
         )),
     ));
 
     cmd.spawn((
         Camera3d::default(),
-        Transform::from_xyz(0f32, 0f32, -8f32).looking_at(Vec3::ZERO, Vec3::Y),
+        Transform::from_xyz(0.0, 0.0, -8.0).looking_at(Vec3::ZERO, Vec3::Y),
     ));
 }
